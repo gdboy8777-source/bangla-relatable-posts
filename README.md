@@ -18,3 +18,7 @@ cd render && npm ci
 node render.mjs 0 1 out        # সব
 ONLY_IDS=1,2,3 node render.mjs 0 1 out
 ```
+
+## AmaGolpo নতুন ডিজাইনের ব্যাকআপ
+
+[`amagolpo/`](amagolpo/) ফোল্ডারে নতুন সাইটের বিল্ড ও পোস্ট নম্বর ছাড়া ১০০টি ২১৬০×২৭০০ PNG রয়েছে। আগের `posts/` অপরিবর্তিত। বিস্তারিত ও পুনরায় রেন্ডারের নির্দেশ ওই ফোল্ডারের README-তে।

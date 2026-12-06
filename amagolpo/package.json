@@ -1,0 +1,7 @@
+{
+  "name": "amagolpo-post-backup",
+  "private": true,
+  "type": "module",
+  "scripts": { "render": "node render-posts.mjs" },
+  "devDependencies": { "playwright": "1.65.2" }
+}
