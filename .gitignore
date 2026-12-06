@@ -1,0 +1,7 @@
+node_modules
+dist
+preview
+render/node_modules
+render/out
+.env
+*.log
